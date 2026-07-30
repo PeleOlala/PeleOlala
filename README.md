@@ -34,7 +34,3 @@ the border.
 - 🌐 [holodaieva.dev](https://holodaieva.dev)
 - 💼 Independent Odoo developer, based near Lyon 🇫🇷 with
   Ukrainian roots 🇺🇦
-
-*Currently proposing co-maintainership of `OCA/l10n-ukraine`
-via [PR #147](https://github.com/OCA/repo-maintainer-conf/pull/147) —
-comments and support welcome.*
