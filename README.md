@@ -22,10 +22,9 @@ the border.
 
 - Building the open-source **l10n_ua HR Suite** for the Odoo
   App Store
-- Contributing the foundation layer to
-  [OCA/l10n-ukraine](https://github.com/OCA/l10n-ukraine) —
-  see [roadmap #19](https://github.com/OCA/l10n-ukraine/issues/19)
-  for what's planned
+- Contributor to [OCA/l10n-ukraine](https://github.com/OCA/l10n-ukraine) —
+  first module [`l10n_ua_hr_job_classifier`](https://github.com/OCA/l10n-ukraine/tree/18.0/l10n_ua_hr_job_classifier) 
+  merged, more to come per [roadmap #19](https://github.com/OCA/l10n-ukraine/issues/19)
 - Available for reviews and collaboration on Ukrainian HR /
   regulatory Odoo modules
 
