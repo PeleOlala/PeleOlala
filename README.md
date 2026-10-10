@@ -9,7 +9,7 @@ networks. The title changed over time, but the work meant the same
 thing: be whatever the team needs that week — developer, sysadmin,
 DBA. In 2015 I went independent and met Odoo for the first time.
 
-Since then I have shipped on Odoo from **v9 through v19** —
+Since then I have shipped on Odoo from **v9 through v20** —
 Community and Enterprise, custom modules and core extensions,
 for Ukrainian and French clients. Two and a half years inside
 **a French Odoo integrator near Lyon** taught me how to be a
