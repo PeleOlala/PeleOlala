@@ -31,5 +31,5 @@ the border.
 ## Contact
 
 - 🌐 [holodaieva.dev](https://holodaieva.dev)
-- 💼 Independent Odoo developer, based near Lyon 🇫🇷 with
+- 💼 Odoo developer, based near Lyon 🇫🇷 with
   Ukrainian roots 🇺🇦
